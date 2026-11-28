@@ -1,0 +1,3 @@
+name	type	source	detector	wavelength_nominal	units	status	description
+S1_D1 StO2	MISC	S1	D1	n/a	n/a	good	StO2 left (time-resolved NIRS), 5-s bins
+S2_D2 StO2	MISC	S2	D2	n/a	n/a	good	StO2 right (time-resolved NIRS), 5-s bins

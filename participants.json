@@ -1,0 +1,8 @@
+{
+  "age": {
+    "Description": "Age from the source demographic table"
+  },
+  "sex": {
+    "Description": "Sex from the source demographic table"
+  }
+}

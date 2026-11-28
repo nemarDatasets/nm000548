@@ -1,0 +1,7 @@
+onset	duration	trial_type
+0.0	100.0	protocol_A
+105.0	665.0	protocol_b
+775.0	190.0	protocol_A
+970.0	895.0	protocol_T
+1870.0	1150.0	protocol_HV
+3025.0	1734.975	protocol_r

@@ -1,0 +1,33 @@
+{
+  "Name": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Susanna Tagliabue",
+    "Turgut Durduran"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/22133950",
+      "DOI": "doi:10.5281/zenodo.22133950"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1117/1.nph.13.3.035010"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Original authors / acquisition device",
+      "Description": "5-s binned traces computed by the authors (files hemodynamics_binned_data_id*.csv)."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS intake round 2 (claude-fnirs-intake2)",
+      "Description": "Format conversion of the per-patient binned CSVs to SNIRF; values unchanged."
+    }
+  ],
+  "EthicsApprovals": [
+    "The clinical research ethics committee of the hospital (ACU-AT-203/2012-3531) has reviewed and approved the study protocol, which complied with the Declaration of Helsinki. World Medical Association, “World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects,” JAMA 310(20), 2191–2194 (2013)."
+  ]
+}

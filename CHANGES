@@ -1,0 +1,3 @@
+1.0.0 2026-11-28
+  - CSV converted to SNIRF; values unchanged; NaN stays NaN.
+  - Spectrogram, CAR-index, box-plot and variability tables (derived analysis outputs) are not converted.
