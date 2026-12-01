@@ -1,3 +1,11 @@
+1.0.1 2026-12-01
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: HowToAcknowledge citation.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
 1.0.0 2026-11-28
   - CSV converted to SNIRF; values unchanged; NaN stays NaN.
   - Spectrogram, CAR-index, box-plot and variability tables (derived analysis outputs) are not converted.

@@ -1,7 +1,7 @@
 {
   "Name": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -11,7 +11,7 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/22133950",
-      "DOI": "doi:10.5281/zenodo.22133950"
+      "DOI": "10.5281/zenodo.22133950"
     }
   ],
   "ReferencesAndLinks": [
@@ -29,5 +29,6 @@
   ],
   "EthicsApprovals": [
     "The clinical research ethics committee of the hospital (ACU-AT-203/2012-3531) has reviewed and approved the study protocol, which complied with the Declaration of Helsinki. World Medical Association, “World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects,” JAMA 310(20), 2191–2194 (2013)."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite Susanna Tagliabue, Turgut Durduran. \"Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol\". https://zenodo.org/records/22133950, and this NEMAR deposit."
 }
