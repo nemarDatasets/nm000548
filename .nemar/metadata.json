@@ -1,10 +1,56 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
+  "description": "Multimodal neuromonitoring recordings from two neurocritical-care patients with traumatic brain injury, collected during a hyperventilation protocol to study surrogates of cerebral autoregulation. The data contain tissue oxygen saturation from time-resolved NIRS, blood flow index from diffuse correlation spectroscopy, intracranial pressure, mean arterial blood pressure and cerebral perfusion pressure, all in 5-s bins. This BIDS-NIRS derivative is a signal-identical SNIRF conversion of the original Zenodo release.",
+  "methods_description": "Tissue oxygen saturation was measured with time-resolved NIRS and blood flow index with diffuse correlation spectroscopy, alongside ICP, MABP and CPP. The authors computed 5-s binned traces. These were converted from per-patient CSV files to SNIRF with values unchanged, and events were derived from the source 'Protocol' column.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
-    "Susanna Tagliabue": {},
-    "Turgut Durduran": {}
+    "Susanna Tagliabue": {
+      "orcid": "0000-0003-3714-1168",
+      "affiliations": [
+        {
+          "name": "ICFO - Institut de Ciències Fotòniques"
+        }
+      ]
+    },
+    "Turgut Durduran": {
+      "orcid": "0000-0001-5838-1027",
+      "affiliations": [
+        {
+          "name": "ICFO - Institut de Ciències Fotòniques"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "diffuse correlation spectroscopy"
+    },
+    {
+      "term": "Brain Injuries, Traumatic",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000070642"
+    },
+    {
+      "term": "cerebral autoregulation"
+    },
+    {
+      "term": "hyperventilation"
+    },
+    {
+      "term": "Intracranial Pressure",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007427"
+    },
+    {
+      "term": "neurocritical care"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22133950",
@@ -27,14 +73,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "263 KB (3 files)"
   ],
@@ -43,34 +86,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "This dataset contains multimodal neuromonitoring recordings from two neurocritical-care patients with traumatic brain injury, collected during a hyperventilation protocol. It includes tissue oxygen saturation from time-resolved NIRS, blood flow index from diffuse correlation spectroscopy, intracranial pressure, mean arterial blood pressure and cerebral perfusion pressure, all in 5-s bins. The data are used to study surrogates of cerebral autoregulation and are provided as a BIDS-NIRS (SNIRF) conversion of the original binned traces.",
-  "methods_description": "Tissue oxygen saturation was measured with time-resolved NIRS and blood flow index with diffuse correlation spectroscopy, alongside ICP, MABP and CPP, during a hyperventilation protocol. Signals were binned into 5-s intervals by the original authors. The per-patient CSV files were converted to SNIRF with values unchanged.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "diffuse correlation spectroscopy"
-    },
-    {
-      "term": "traumatic brain injury"
-    },
-    {
-      "term": "cerebral autoregulation"
-    },
-    {
-      "term": "Hyperventilation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006985"
-    },
-    {
-      "term": "Intracranial Pressure",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007427"
-    },
-    {
-      "term": "neurocritical care"
-    }
-  ],
-  "source_hash": "73ecee94cd941aa4724204c452325940d617f0f73d7cafc4394ec99074c268db"
+  "source_hash": "8445caccd8e7079078353b13c91c0bb5e20adbbb278394b7436875b39d6d6cc3"
 }
