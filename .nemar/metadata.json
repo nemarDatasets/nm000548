@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
-  "description": "This dataset contains multimodal neuromonitoring recordings from two neurocritical-care patients with traumatic brain injury, collected during a hyperventilation protocol. It includes tissue oxygen saturation from time-resolved NIRS, blood flow index from diffuse correlation spectroscopy, intracranial pressure, mean arterial blood pressure and cerebral perfusion pressure, all in 5-s bins. The data support study of surrogates of cerebral autoregulation. This is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
-  "methods_description": "Time-resolved NIRS provided tissue oxygen saturation and diffuse correlation spectroscopy provided blood flow index. These were recorded alongside ICP, MABP and CPP during a hyperventilation protocol, and the signals were binned into 5-s intervals by the original authors. Per-patient CSV files were converted to SNIRF with values unchanged.",
+  "description": "This dataset contains multimodal neuromonitoring recordings from two neurocritical-care patients with traumatic brain injury undergoing a hyperventilation protocol. It includes tissue oxygen saturation measured by time-resolved NIRS and blood flow index measured by diffuse correlation spectroscopy. Intracranial pressure, mean arterial blood pressure and cerebral perfusion pressure are also provided. All signals are binned at 5 s and are used to study surrogates of cerebral autoregulation. The data were converted to BIDS-NIRS (SNIRF) from the original release.",
+  "methods_description": "Time-resolved NIRS (tissue oxygen saturation) and diffuse correlation spectroscopy (blood flow index) were recorded bilaterally together with ICP, MABP and CPP during a hyperventilation protocol. Traces were binned in 5-s intervals by the original authors and converted to SNIRF with values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,16 +32,20 @@
       "term": "diffuse correlation spectroscopy"
     },
     {
-      "term": "cerebral autoregulation"
-    },
-    {
       "term": "traumatic brain injury"
     },
     {
-      "term": "hyperventilation"
+      "term": "cerebral autoregulation"
     },
     {
-      "term": "intracranial pressure"
+      "term": "Hyperventilation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006985"
+    },
+    {
+      "term": "Intracranial Pressure",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007427"
     },
     {
       "term": "neurocritical care"
@@ -79,8 +83,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "662ce4eb17f36b2c09fd559469dc516397c810a76c5265902a3da60849eaba51"
+  "source_hash": "3755b279d15e9dcea876f3f9131c39b80819caf52ce7cfceec81d6bc7ae544a8"
 }
