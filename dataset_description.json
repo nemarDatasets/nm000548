@@ -1,7 +1,7 @@
 {
   "Name": "Towards comprehensive multimodal neuromonitoring of surrogates of cerebral autoregulation in traumatic brain injury: insights from a hyperventilation protocol",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
